@@ -1,0 +1,77 @@
+/* ===== GLOBAL SMOOTHNESS ===== */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+body {
+  background-color: #f8fafc;
+}
+
+/* ===== CARD POLISH ===== */
+.card {
+  border-radius: 14px !important;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== STAT CARDS ===== */
+.card .fw-bold {
+  letter-spacing: 0.3px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  background: linear-gradient(180deg, #020617, #020617);
+}
+
+.sidebar a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+}
+
+/* ===== SIDEBAR BADGE ===== */
+.sidebar-badge {
+  background: crimson;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 20px;
+  color: white;
+}
+
+/* ===== BUTTON POLISH ===== */
+.btn {
+  border-radius: 10px !important;
+}
+
+/* ===== TABLE ===== */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ===== DARK THEME SUPPORT ===== */
+.dark body {
+  background: #020617;
+}
+
+.dark .card {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.dark .table {
+  color: #e5e7eb;
+}
+
+.dark .text-muted {
+  color: #9ca3af !important;
+}
